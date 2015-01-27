@@ -3,9 +3,10 @@
 * [Business Purpose](https://github.com/oldgittroy/SPSDallas2015/wiki/Business-Purpose)
 * Design:  
 > * [MVC](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-MVC)
+> * [AngularJS Features](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--AngularJS-Features)
 > * [Link Step](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Link-Step)
 > * [DI](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-DI)
-> * [AngularJS Features](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--AngularJS-Features)
+>  * Repository and Unit of Work
 
 * Views
 >  * [Menu HTML](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Menu-HTML)
@@ -16,6 +17,7 @@
 
 * Injected Services:
 >  * [REST](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--The-Ease-of-REST)
+>  * [CSOM](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--CSOM)
 
 * Model
 
