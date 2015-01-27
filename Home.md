@@ -6,8 +6,8 @@
 > * [AngularJS Features](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--AngularJS-Features)
 > * [Link Step](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Link-Step)
 > * [DI](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-DI) 
->  * [Repository Pattern](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Repository-Pattern)
->  * Repository and Unit of Work
+> * [Repository Pattern](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Repository-Pattern)
+> * [Unit of Work Pattern](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Unit-of-Work)
 
 * Views
 >  * [Menu HTML](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Menu-HTML)
