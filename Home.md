@@ -5,7 +5,7 @@
 [MVC](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-MVC)
 [Link Step](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Link-Step)
 [DI](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-DI)
-AngularJS Features
+[AngularJS Features](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--AngularJS-Features)
 
 * Views
 * Controller
