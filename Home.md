@@ -16,7 +16,13 @@
 >  * [Demo:  jQuery Mega Menu](https://github.com/oldgittroy/SPSDallas2015/tree/master/jQueryMegaMenu)
 >  * [Demo:  Angular Mega Menu with Directive Wrapper](https://github.com/oldgittroy/SPSDallas2015/tree/master/AngularMegaMenu)
 
-* Controller: [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
+* Model:
+>  * [SharePoint 2013 Term Store](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Not-Your-Daddy's-Term-Store)
+>  * [Term Set Schema](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:-Term-Set-Schema)
+>  * [Schema vs Ontology](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Schema-vs-Ontology)
+
+* Controller: 
+>  * [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
 
 * Injected Services:
 >  * [REST](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--The-Ease-of-REST)
@@ -24,7 +30,3 @@
 >  * [CSOM](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--CSOM)
 >  * [Demo:  Term Store as Unit of Work](https://github.com/oldgittroy/SPSDallas2015/tree/master/AngularTaxonomy)
 
-* Model:
->  * [SharePoint 2013 Term Store](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Not-Your-Daddy's-Term-Store)
->  * [Term Set Schema](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:-Term-Set-Schema)
->  * [Schema vs Ontology](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Schema-vs-Ontology)
