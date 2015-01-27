@@ -9,6 +9,9 @@
 > * [Repository Pattern](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Repository-Pattern)
 > * [Unit of Work Pattern](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Unit-of-Work)
 
+* Modules
+>  * [Module Loading and DI](https://github.com/oldgittroy/SPSDallas2015/wiki/Modules:--The-Angular-App)
+
 * Views
 >  * [Menu HTML](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Menu-HTML)
 >  * [Mega Menu CSS](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Mega-Menu-CSS)
