@@ -1,2 +1,2 @@
-Navigation Links
-Custom Properties
+* Navigation Links
+* Custom Properties
