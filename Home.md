@@ -8,7 +8,8 @@
 > * [AngularJS Features](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--AngularJS-Features)
 
 * Views
+>  * [Menu HTML](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Menu-HTML)
 * Controller: 
->  [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
+>  * [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
 * Model
 
