@@ -19,6 +19,7 @@
 
 * Injected Services:
 >  * [REST](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--The-Ease-of-REST)
+>  * [Demo:  REST Based User Profile Service](https://github.com/oldgittroy/SPSDallas2015/tree/master/AngularProfile)
 >  * [CSOM](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--CSOM)
 
 * Model:
