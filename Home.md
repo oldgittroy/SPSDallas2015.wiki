@@ -1,9 +1,9 @@
 # Godlike SharePoint Navigation
 
 * [Business Purpose](https://github.com/oldgittroy/SPSDallas2015/wiki/Business-Purpose)
-* Design
+* Design:  
 [MVC](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-MVC)
-Link Step
+[Link Step](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Link-Step)
 [DI](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-DI)
 AngularJS Features
 
