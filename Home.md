@@ -1,4 +1,4 @@
-# Godlike SharePoint Navigation
+# Better SharePoint Navigation
 
 * [Business Purpose](https://github.com/oldgittroy/SPSDallas2015/wiki/Business-Purpose)
 * Design:  
@@ -8,6 +8,7 @@
 > [AngularJS Features](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--AngularJS-Features)
 
 * Views
-* Controller
+* Controller: 
+[Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
 * Model
 
