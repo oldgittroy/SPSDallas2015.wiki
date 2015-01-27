@@ -9,7 +9,6 @@
 
 * Views
 >  * [Menu HTML](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Menu-HTML)
-* Controller: 
->  * [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
+* Controller: [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
 * Model
 
