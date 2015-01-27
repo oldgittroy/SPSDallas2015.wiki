@@ -19,5 +19,6 @@
 >  * [REST](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--The-Ease-of-REST)
 >  * [CSOM](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--CSOM)
 
-* Model
+* Model:
+>  * [SharePoint 2013 Term Store](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Not-Your-Daddy's-Term-Store)
 
