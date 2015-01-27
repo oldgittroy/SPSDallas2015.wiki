@@ -14,5 +14,8 @@
 
 * Controller: [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
 
+* Injected Services:
+>  * [REST](https://github.com/oldgittroy/SPSDallas2015/wiki/Services:--The-Ease-of-REST)
+
 * Model
 
