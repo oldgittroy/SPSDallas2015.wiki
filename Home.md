@@ -21,4 +21,5 @@
 
 * Model:
 >  * [SharePoint 2013 Term Store](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Not-Your-Daddy's-Term-Store)
+>  * [Term Set Schema](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:-Term-Set-Schema)
 
