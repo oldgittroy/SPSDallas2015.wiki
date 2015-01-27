@@ -10,6 +10,7 @@
 * Views
 >  * [Menu HTML](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Menu-HTML)
 >  * [Mega Menu CSS](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Mega-Menu-CSS)
+>  * [Fat Footer](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Fat-Footer)
 
 * Controller: [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
 
