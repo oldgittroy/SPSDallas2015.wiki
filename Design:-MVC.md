@@ -1,10 +1,12 @@
-View = Master Page and Partial Views
+* View = Master Page and Partial Views
 
-Controller = Uses data from the model to determine which view to show
+* Controller = Uses data from the model to determine which view to show
 
-Model = Term Store
+* Model = Term Store
 
 
+
+***
 
 Why MVC?  Isn't jquery enough?
 
