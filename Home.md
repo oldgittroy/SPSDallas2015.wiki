@@ -12,6 +12,7 @@
 >  * [Menu HTML](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Menu-HTML)
 >  * [Mega Menu CSS](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Mega-Menu-CSS)
 >  * [Fat Footer](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Fat-Footer)
+>  * [Demo:  jQuery Mega Menu](https://github.com/oldgittroy/SPSDallas2015/tree/master/jQueryMegaMenu)
 
 * Controller: [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
 
