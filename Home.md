@@ -2,7 +2,7 @@
 
 * [Business Purpose](https://github.com/oldgittroy/SPSDallas2015/wiki/Business-Purpose)
 * Design
-MVC
+[MVC](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-MVC)
 DI
 AngularJS Features
 * Views
