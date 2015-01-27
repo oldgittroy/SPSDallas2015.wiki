@@ -1,5 +1,5 @@
-Modules
-App
-Controllers
-Services/Factories
-Directives
+>  * Modules
+>  * App
+>  * Controllers
+>  * Services/Factories
+>  * Directives
