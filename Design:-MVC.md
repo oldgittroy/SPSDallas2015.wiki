@@ -4,7 +4,7 @@
 
 * Model = Term Store
 
-
+![](https://i-msdn.sec.s-msft.com/dynimg/IC114765.gif)
 
 ***
 
