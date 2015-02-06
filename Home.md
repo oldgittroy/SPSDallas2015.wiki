@@ -10,6 +10,11 @@
 > * [Repository Pattern](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Repository-Pattern)
 > * [Unit of Work Pattern](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Unit-of-Work)
 
+* Domain Model:
+>  * [SharePoint 2013 Term Store](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Not-Your-Daddy's-Term-Store)
+>  * [Term Set Schema](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:-Term-Set-Schema)
+>  * [Schema vs Ontology](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Schema-vs-Ontology)
+
 * Modules
 >  * [Module Loading and DI](https://github.com/oldgittroy/SPSDallas2015/wiki/Modules:--The-Angular-App)
 
@@ -19,11 +24,6 @@
 >  * [Demo:  jQuery Mega Menu](https://github.com/oldgittroy/SPSDallas2015/tree/master/jQueryMegaMenu)
 >  * [Demo:  Angular Mega Menu with Directive Wrapper](https://github.com/oldgittroy/SPSDallas2015/tree/master/AngularMegaMenu)
 >  * [Fat Footer](https://github.com/oldgittroy/SPSDallas2015/wiki/View:--Fat-Footer)
-
-* Model:
->  * [SharePoint 2013 Term Store](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Not-Your-Daddy's-Term-Store)
->  * [Term Set Schema](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:-Term-Set-Schema)
->  * [Schema vs Ontology](https://github.com/oldgittroy/SPSDallas2015/wiki/Model:--Schema-vs-Ontology)
 
 * Controller: 
 >  * [Controller](https://github.com/oldgittroy/SPSDallas2015/wiki/Controller:)
