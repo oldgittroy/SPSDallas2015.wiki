@@ -2,6 +2,7 @@
 
 * [Business Purpose](https://github.com/oldgittroy/SPSDallas2015/wiki/Business-Purpose)
 * Design:  
+> * [Domain Driven Design](https://github.com/oldgittroy/SPSDallas2015/wiki/Domain-Driven-Design)
 > * [MVC](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:-MVC)
 > * [AngularJS Features](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--AngularJS-Features)
 > * [Link Step](https://github.com/oldgittroy/SPSDallas2015/wiki/Design:--Link-Step)
