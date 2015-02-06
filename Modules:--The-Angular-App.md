@@ -14,3 +14,4 @@ Angular loads in distinct modules for each part of the application
 >  `]);`
 
 
+In what order do modules get loaded?  Loader frameworks such as RequireJS and CommonJS can control the order of loading and dependencies.  Will this replace SharePoint On Demand calls?
